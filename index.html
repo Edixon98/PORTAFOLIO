@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDIXON ZAMIR SAENZ CASTELLANOS... APRENDIZ SENA</title>
+  <!--
+    Sobre mi:
+    Edixon Saenz Castellanos, aprendiz de Analisis y Desarrollo de Software (ADSO) en el SENA.
+    Este portafolio muestra quien soy, como trabajo y algunos proyectos hechos con HTML, CSS y JavaScript.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER: Navegacion simple -->
+  <header class="header">
+    <div class="contenedor header__flex">
+      <a href="#inicio" class="logo"><span class="logo__signo">&lt;</span>EDI. CAST<span class="logo__signo">&gt;</span></a>
+      <nav class="nav">
+        <ul class="nav__lista">
+          <li><a href="#inicio" class="nav__enlace">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav__enlace">Sobre mi</a></li>
+          <li><a href="#proyectos" class="nav__enlace">Proyectos</a></li>
+          <li><a href="#contacto" class="nav__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="contenedor hero__contenido">
+        <p class="hero__etiqueta"> ¡HOLA, MUCHO GUSTO!</p>
+        <h1 class="hero__titulo">Construyo interfaces web <span class="texto-degradado">claras, rapidas y accesibles</span>.</h1>
+        <p class="hero__descripcion">
+          Soy aprendiz de Analisis y Desarrollo de Software (ADSO) en el SENA. Este portafolio
+          resume quien soy, como trabajo y algunos proyectos que he construido con HTML, CSS y JavaScript.
+        </p>
+        <div class="hero__acciones">
+          <a href="#proyectos" class="boton">Ver proyectos</a>
+          <span class="hero__cursor" aria-hidden="true">edixon@portafolio<span class="parpadeo">_</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="sobre-mi">
+      <div class="contenedor sobre-mi__flex">
+        <div class="sobre-mi__texto">
+          <p class="subtitulo"> sobre mi</p>
+          <h2>Sobre mi</h2>
+          <p>
+            Me forme resolviendo problemas antes de escribir codigo: entender el layout, la
+            jerarquia visual y la experiencia del usuario primero, y la sintaxis despues.
+          </p>
+          <div class="habilidades">
+            <span class="habilidad">HTML5 semantico</span>
+            <span class="habilidad">CSS3 (Flex & Grid)</span>
+            <span class="habilidad">Diseño responsive</span>
+          </div>
+        </div>
+        <div class="sobre-mi__tarjeta">
+          <p><span class="comentario"></span> Un buen layout no se nota; simplemente funciona desde cualquier pantalla. <span class="comentario">
+
+            
+          </span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="proyectos">
+      <div class="contenedor">
+        <p class="subtitulo"> portafolio</p>
+        <h2 class="seccion-titulo">Proyectos recientes</h2>
+
+        <div class="proyectos__grid">
+          <!-- Proyecto 1 -->
+          <article class="tarjeta tarjeta--1">
+            <div class="tarjeta__cuerpo">
+              <h3>Gestor de tareas</h3>
+              <p>Aplicacion para organizar pendientes por prioridad, hecha con HTML, CSS y JavaScript puro.</p>
+              <div class="tarjeta__tags">
+                <span class="tag">.html</span>
+                <span class="tag">.css</span>
+                <span class="tag">.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article class="tarjeta tarjeta--2">
+            <div class="tarjeta__cuerpo">
+              <h3>Landing de producto</h3>
+              <p>Pagina de aterrizaje responsive con animaciones al hacer scroll y formulario de contacto.</p>
+              <div class="tarjeta__tags">
+                <span class="tag">flexbox</span>
+                <span class="tag">grid</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3 -->
+          <article class="tarjeta tarjeta--3">
+            <div class="tarjeta__cuerpo">
+              <h3>Clima en tiempo real</h3>
+              <p>Consumo de una API publica para mostrar el clima actual segun la ciudad ingresada.</p>
+              <div class="tarjeta__tags">
+                <span class="tag">api</span>
+                <span class="tag">.js</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+      <div class="contenedor">
+        <p class="subtitulo">contacto</p>
+        <h2>¿Hablamos de tu proximo proyecto?</h2>
+        <p>Escribeme y te respondere lo antes posible</p>
+        <a href="edioxnval14@gmail.com" class="boton-contacto">edixonval14@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="contenedor footer__flex">
+      <p>&copy; 2026 Edixon Saenz Castellanos. Todos los derechos reservados.</p>
+      <div class="footer__enlaces">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mi</a>
+        <a href="#proyectos">Proyectos</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
